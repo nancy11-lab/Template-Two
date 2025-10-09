@@ -40,13 +40,14 @@ myLinks.forEach((link) => {
 });
 
 /*-------------- Create Image Slider-------------------------- -----*/
+const baseUrl = window.location.hostname.includes("github.io") ? "/Template-Two/" : "./"
 
 let landing = document.querySelector(".landing");
 console.log(landing);
 let arrayOfImages = [
-  "images/landing.jpg",
-  "images/subscribe.jpg",
-  "images/stats.png",
+  `${baseUrl}images/landing.jpg`,
+  `${baseUrl}images/subscribe.jpg`,
+  `${baseUrl}images/stats.png`,
 ];
 
 let currentSlide = 1;
