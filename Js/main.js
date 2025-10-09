@@ -44,9 +44,9 @@ myLinks.forEach((link) => {
 let landing = document.querySelector(".landing");
 console.log(landing);
 let arrayOfImages = [
-  "/images/landing.jpg",
-  "/images/subscribe.jpg",
-  "/images/stats.png",
+  "images/landing.jpg",
+  "images/subscribe.jpg",
+  "images/stats.png",
 ];
 
 let currentSlide = 1;
